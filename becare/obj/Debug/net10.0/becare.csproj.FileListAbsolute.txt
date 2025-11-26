@@ -1,0 +1,14 @@
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\bin\Debug\net10.0\becare.exe
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\bin\Debug\net10.0\becare.deps.json
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\bin\Debug\net10.0\becare.runtimeconfig.json
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\bin\Debug\net10.0\becare.dll
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\bin\Debug\net10.0\becare.pdb
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\obj\Debug\net10.0\becare.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\obj\Debug\net10.0\becare.AssemblyInfoInputs.cache
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\obj\Debug\net10.0\becare.AssemblyInfo.cs
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\obj\Debug\net10.0\becare.csproj.CoreCompileInputs.cache
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\obj\Debug\net10.0\becare.dll
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\obj\Debug\net10.0\refint\becare.dll
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\obj\Debug\net10.0\becare.pdb
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\obj\Debug\net10.0\becare.genruntimeconfig.cache
+C:\Users\LanaAndrade\Documents\FIAP\2025-csharp\chgit1\chcsharp1\becare\obj\Debug\net10.0\ref\becare.dll
