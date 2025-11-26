@@ -1,4 +1,4 @@
-# HealthActivityApp (Arrays)
+# BeCare
 
 Aplicação console em C# para registrar e acompanhar atividades de saúde
 utilizando apenas arrays em memória (sem banco de dados).
@@ -64,6 +64,11 @@ utilizando apenas arrays em memória (sem banco de dados).
 - Valores numéricos são lidos com `double.TryParse` e não podem ser negativos.
 - Datas são lidas com `DateTime.TryParseExact` no formato `dd/MM/yyyy`.
 - Opções do menu são verificadas, exibindo mensagem em caso de opção inválida.
+
+## Tecnologias Utilizadas
+- C#
+- .NET SDK
+- Arrays em memória
 
 ## Como executar
 
